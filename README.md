@@ -1,10 +1,4 @@
-<img src="images/banniere.png" alt="Je crée des applis iPhone : Noël, culture générale et action" width="100%">
-
-## Bonjour, moi c'est Alex 👋
-
-Je crée des applis et des jeux pour iPhone.
-
-En ce moment, j'apprends TypeScript, React Native et Expo.
+<img src="images/banniere.png" alt="J'apprends à connaître TypeScript et à créer des applis pour iOS" width="100%">
 
 | | Appli | Où ça en est |
 |:-:|---|---|
