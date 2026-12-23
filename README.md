@@ -2,7 +2,7 @@
 
 ## Bonjour, moi c'est Alex 👋
 
-Je crée des applis et des jeux pour iPhone. J'en ai trois en route, toutes gratuites et en français.
+Je crée des applis et des jeux pour iPhone.
 
 En ce moment, j'apprends TypeScript, React Native et Expo.
 
