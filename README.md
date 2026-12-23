@@ -1,4 +1,4 @@
-<img src="images/banniere-typescript.png" alt="J'apprends TypeScript pour créer des applis iOS" width="100%">
+<img src="images/banniere-trois-applis.png" alt="J'apprends TypeScript pour créer des applis iOS" width="100%">
 
 | | Appli | Où ça en est |
 |:-:|---|---|
