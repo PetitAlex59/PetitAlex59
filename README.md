@@ -4,6 +4,8 @@
 
 Je crée des applis et des jeux pour iPhone. J'en ai trois en route, toutes gratuites et en français.
 
+En ce moment, j'apprends TypeScript, le langage de deux d'entre elles : Ma Forêt de Sapins et Cognitio.
+
 | | Appli | Où ça en est |
 |:-:|---|---|
 | <img src="images/icone-foret.png" alt="" width="72"> | **Ma Forêt de Sapins**<br>Décore ton sapin et ton salon, gagne des flocons dans des mini-jeux et garde un souvenir de chaque Noël. Sans pub. | 🟡 Envoyée à Apple, en attente de vérification |
