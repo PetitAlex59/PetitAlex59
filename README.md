@@ -4,7 +4,7 @@
 
 Je crée des applis et des jeux pour iPhone. J'en ai trois en route, toutes gratuites et en français.
 
-En ce moment, j'apprends TypeScript, le langage de deux d'entre elles : Ma Forêt de Sapins et Cognitio.
+En ce moment, j'apprends TypeScript, React Native et Expo.
 
 | | Appli | Où ça en est |
 |:-:|---|---|
