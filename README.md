@@ -8,7 +8,8 @@
 
 ## Le journal
 
+- **24 décembre 2026** : Ma Forêt de Sapins et Cognitio attendent toujours la vérification d'Apple. Prochaine étape : CRS Last Shield, dont la sortie est visée en janvier 2027. Joyeux Noël à tous et à toutes !
 - **23 décembre 2026** : Cognitio est envoyée à Apple, avec ses fiches et ses quiz utilisables sans connexion. De la musique et des bruitages arrivent dans CRS Last Shield.
 - **19 décembre 2026** : ouverture de ce compte GitHub.
 
-<sub>Le code des applis reste privé. Cette page raconte leur avancée. Dernière mise à jour : 23 décembre 2026.</sub>
+<sub>Le code des applis reste privé. Cette page raconte leur avancée. Dernière mise à jour : 24 décembre 2026.</sub>
