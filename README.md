@@ -8,7 +8,7 @@
 
 ## Le journal
 
-- **26 décembre 2026** : Cognitio est en ligne ! C'est ma première appli publiée, gratuite et à télécharger [sur l'App Store](https://apps.apple.com/fr/app/id6850209319).
+- **26 décembre 2026** : Cognitio est en ligne ! C'est ma première appli publiée, gratuite et à télécharger [sur l'App Store](https://apps.apple.com/fr/app/id6850209319). Au programme : 57 fiches dans 9 univers, des quiz pour se tester et des duels entre amis, sans compte à créer. Merci à celles et ceux qui l'essaient, vos retours m'aideront à préparer la suite.
 - **24 décembre 2026** : Ma Forêt de Sapins et Cognitio attendent toujours la vérification d'Apple. Prochaine étape : CRS Last Shield, dont la sortie est visée en janvier 2027. Joyeux Noël à tous et à toutes !
 - **23 décembre 2026** : Cognitio est envoyée à Apple, avec ses fiches et ses quiz utilisables sans connexion. De la musique et des bruitages arrivent dans CRS Last Shield.
 - **19 décembre 2026** : ouverture de ce compte GitHub.
